@@ -1,0 +1,14 @@
+{
+  "name": "chat-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend CHAT tahap 1: auth, profil, chat pribadi (Node.js, siap Vercel)",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --no-warnings test/api.test.js test/stage2.test.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.0"
+  }
+}
